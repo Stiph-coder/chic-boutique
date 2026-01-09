@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chic Boutique - Products</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">Chic Boutique</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="products-section">
+        <div class="container">
+            <h2>Our Products</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="Images/Summer dress.jpg" alt="Red Dress">
+                    <h3>Red Dress</h3>
+                    <p class="price">$45.00</p>
+                    <button class="btn" onclick="addToCart('Red Dress')">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="Images/Official Men's wear.jpg" alt="Official Men's Wear">
+                    <h3>Official Men's Wear</h3>
+                    <p class="price">$30.00</p>
+                    <button class="btn" onclick="addToCart('Official Men\'s Wear')">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="Images/Denim Jeans.jpg" alt="Denim Jeans">
+                    <h3>Denim Jeans</h3>
+                    <p class="price">$55.00</p>
+                    <button class="btn" onclick="addToCart('Denim Jeans')">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="Images/Winter Coat.jpg" alt="Winter Coat">
+                    <h3>Winter Coat</h3>
+                    <p class="price">$80.00</p>
+                    <button class="btn" onclick="addToCart('Winter Coat')">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="Images/Knitted dress.jpg" alt="Knitted Dress">
+                    <h3>Knitted Dress</h3>
+                    <p class="price">$60.00</p>
+                    <button class="btn" onclick="addToCart('Knitted Dress')">Add to Cart</button>
+                </div>
+                <div class="product-card">
+                    <img src="Images/Casual shirt.jpg" alt="Casual Shirt">
+                    <h3>Casual Shirt</h3>
+                    <p class="price">$70.00</p>
+                    <button class="btn" onclick="addToCart('Casual Shirt')">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Chic Boutique. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
